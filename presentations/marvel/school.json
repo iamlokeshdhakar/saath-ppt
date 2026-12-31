@@ -1,0 +1,12 @@
+{
+  "kind": "clinic",
+  "name": "Marvel Hospital",
+  "place": "Ayodhya Bypass, Bhopal",
+  "added": "2026-12-30",
+  "notes": "https://claude.ai/artifact/KT3YoxHHNbUZPC15VrvfvH",
+  "fonts": [
+    "fraunces 600 800",
+    "figtree 500 700 800"
+  ],
+  "order": 1
+}

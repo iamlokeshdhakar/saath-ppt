@@ -1,0 +1,12 @@
+{
+  "kind": "clinic",
+  "name": "Zindal Hospital",
+  "place": "Ayodhya Bypass, Bhopal",
+  "added": "2026-12-31",
+  "notes": "https://claude.ai/artifact/YA2K44KERhFJeAxyshEzVh",
+  "fonts": [
+    "overpass 400 600 800 900",
+    "plus-jakarta-sans 500 700 800"
+  ],
+  "order": 4
+}

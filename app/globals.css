@@ -1,0 +1,118 @@
+:root { color-scheme: light; --ink: #12302f; --night: #0f3b3b; --teal: #19615d; --mint: #dfece6; --lamp: #ffc83d; --shade: drop-shadow(4px 6px 0 rgb(4 32 31 / .17)); }
+* { box-sizing: border-box; min-width: 0; }
+body { margin: 0; background: var(--mint); color: var(--ink); font: 500 16px/1.5 "Plus Jakarta Sans", system-ui, sans-serif; overflow-x: clip; -webkit-text-size-adjust: 100%; }
+h1, h2, h3 { margin: 0; font-weight: 800; letter-spacing: -.03em; line-height: 1.05; text-wrap: balance; }
+ul { list-style: none; margin: 0; padding: 0; }
+svg { display: block; }
+button, input { font: inherit; color: inherit; }
+button { appearance: none; border: 0; cursor: pointer; }
+:focus-visible { outline: 3px solid var(--lamp); outline-offset: 3px; }
+.wide { width: min(1160px, 100% - 40px); margin-inline: auto; }
+
+/* the list of schools */
+header { position: relative; background: var(--night); color: #fff; padding-bottom: 262px; overflow: hidden; }
+header .wide { position: relative; z-index: 1; }
+.top { display: flex; justify-content: space-between; align-items: center; padding: 22px 0; }
+.quiet { min-height: 44px; padding: 0 18px; margin-right: -18px; border-radius: 99px; background: none; color: var(--mint); font-weight: 700; }
+.quiet:hover { background: rgb(255 255 255 / .1); }
+header h1 { padding-top: 44px; font-size: clamp(38px, 6vw, 72px); }
+.hills { position: absolute; left: 0; bottom: -1px; width: 100%; height: 190px; }
+header .lamp { position: absolute; top: -78px; right: max(130px, 50% - 430px); width: 250px; height: 406px; }
+.schools { display: flex; flex-wrap: wrap; gap: 32px; position: relative; }
+main section { position: relative; margin-top: -196px; margin-bottom: 52px; }
+section h2 { margin-bottom: 18px; font-size: 26px; }
+section h2 { color: #fff; }
+.tabs { display: flex; gap: 8px; margin: 0 0 20px -4px; }
+.tabs a { display: flex; align-items: center; min-height: 48px; padding: 0 22px; border-radius: 99px; color: var(--teal); font-size: 20px; font-weight: 800; letter-spacing: -.02em; text-decoration: none; }
+.tabs a:hover { background: #cfe1d8; }
+.tabs a[aria-current] { background: var(--night); color: #fff; }
+.how { display: flex; gap: 32px; }
+.how > li { width: calc(50% - 16px); }
+.how .card { display: flex; align-items: center; gap: 18px; }
+.how .cover { flex: 0 0 36%; }
+.say { flex: 1; display: flex; align-items: center; gap: 12px; }
+.how .label { padding: 0; }
+.how .open { margin: 0 6px 0 0; }
+.soon { flex: none; margin-right: 8px; color: #456463; font-weight: 700; }
+.schools > li { width: calc(50% - 16px); }
+.how > li, .schools > li { filter: var(--shade); transition: transform .25s cubic-bezier(.3, .7, .2, 1), filter .25s; }
+.how > li:has(a:hover), .schools > li:has(a:hover) { transform: translateY(-6px) rotate(-.5deg); filter: drop-shadow(8px 14px 0 rgb(4 32 31 / .15)); }
+.how > li:has(a:active), .schools > li:has(a:active) { transform: none; }
+.how > li:has(a:focus-visible), .schools > li:has(a:focus-visible) { outline: 4px solid var(--lamp); outline-offset: 4px; }
+/* cut by hand, so no edge is quite straight */
+.card { display: block; height: 100%; padding: 14px; background: #fff; color: inherit; text-decoration: none; clip-path: polygon(.3% .9%, 52% 0, 99.6% .5%, 100% 48%, 99.4% 99.3%, 46% 100%, 0 99.2%, .5% 40%); outline: 0; }
+.how > li:nth-child(even) .card, .schools > li:nth-child(even) .card { clip-path: polygon(0 .3%, 40% .9%, 100% 0, 99.5% 55%, 99.8% 100%, 58% 99.2%, .4% 99.8%, .1% 60%); }
+.cover { display: block; overflow: hidden; background: var(--night); }
+.cover > svg { width: 100%; height: auto; }
+.foot { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+.label { flex: 1; padding: 18px 0 8px 8px; }
+.label strong { display: block; font-size: clamp(21px, 2.4vw, 26px); font-weight: 800; letter-spacing: -.02em; line-height: 1.15; }
+.label span { display: block; margin-top: 3px; color: #456463; }
+.open { flex: none; display: flex; align-items: center; gap: 8px; min-height: 48px; margin: 12px 6px 4px 0; padding: 0 18px 0 22px; border-radius: 99px; background: var(--lamp); font-weight: 800; }
+/* schools still being drawn share one long strip */
+.schools > .wait { width: 100%; }
+.later { display: flex; align-items: center; gap: 28px; }
+.later .cover { flex: 0 0 30%; }
+.later > div { flex: 1; }
+.later h3 { margin: 0 0 6px; font-size: 21px; font-weight: 800; letter-spacing: -.02em; line-height: 1.2; }
+.later ul { display: flex; flex-wrap: wrap; margin: 0; color: #3b5a59; }
+.later li { width: 50%; padding: 3px 12px 3px 0; line-height: 1.35; }
+.private { margin: 44px 0 56px; max-width: 720px; }
+.private summary { display: inline-flex; align-items: center; min-height: 44px; cursor: pointer; color: var(--teal); font-weight: 700; list-style: none; }
+.private summary::-webkit-details-marker { display: none; }
+.private summary::before { content: ""; width: 9px; height: 9px; margin: 0 14px 0 4px; border: solid; border-width: 0 3px 3px 0; rotate: -45deg; transition: rotate .2s; }
+.private[open] summary::before { rotate: 45deg; }
+.private p { margin: 2px 0 10px 26px; }
+.private ul { margin-left: 26px; }
+.private li { display: flex; flex-wrap: wrap; align-items: center; gap: 0 24px; padding: 6px 0; border-top: 2px solid #c4d9cf; }
+.private li strong { flex: 1 0 180px; }
+.private a { display: inline-flex; align-items: center; min-height: 44px; color: var(--teal); font-weight: 700; text-underline-offset: 4px; }
+
+/* the login page */
+.door { position: relative; min-height: 100dvh; display: flex; align-items: center; justify-content: center; padding: 0 20px 40px; overflow: hidden; background: var(--night); }
+.door .stars { position: absolute; inset: 0; width: 100%; height: 100%; }
+.door .hills { height: 32vh; }
+.door form { position: relative; width: min(380px, 100%); }
+.door .lamp { width: 250px; height: 406px; margin: -40px auto -118px; overflow: visible; }
+.lamp .lit { transition: opacity .5s; }
+.door .lit { opacity: 0; }
+.door form:has(#password:not(:placeholder-shown)) .lit { opacity: 1; }
+.paper { position: relative; padding: 30px 30px 32px; background: #fff; clip-path: polygon(0 .6%, 48% 0, 100% .9%, 99.3% 52%, 100% 99.4%, 50% 100%, .6% 99%, .2% 44%); }
+.door h1 { margin: 14px 0 24px; font-size: 32px; }
+.door label { display: block; margin-bottom: 6px; font-weight: 700; }
+.door #password { width: 100%; height: 52px; padding: 0 16px; border: 2px solid #8db9a0; border-radius: 10px; background: #f0f6f3; font-size: 18px; }
+.door #password:focus { outline: 3px solid var(--lamp); outline-offset: 0; border-color: var(--teal); }
+.door [aria-invalid] { border-color: #d9432f !important; }
+.door p { margin: 10px 0 0; color: #a82c1b; font-weight: 700; }
+.door button { width: 100%; min-height: 52px; margin-top: 18px; border-radius: 99px; background: var(--lamp); font-size: 17px; font-weight: 800; }
+.door button:hover { background: #ffd566; }
+.unseen { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+
+/* three general presentations: the button goes under the words */
+@media (min-width: 901px) { .three > li { width: calc((100% - 64px) / 3); } .three .card { height: 100%; } .three .cover { flex-basis: 44%; } .three .say { flex-direction: column; align-items: flex-start; } .three .label { flex: none; max-width: 100%; } .three .label strong { font-size: 21px; } .three .label span { font-size: 15px; line-height: 1.4; } .three .open { min-height: 44px; padding: 0 14px 0 18px; } }
+/* more than three schools ready: three to a row, so a laptop shows them without much scrolling */
+@media (min-width: 1001px) { .many > li:not(.wait) { width: calc((100% - 64px) / 3); } .many .label strong { font-size: 21px; } .many .open { padding: 0 14px 0 18px; } }
+@media (max-width: 1000px) { header .lamp { right: 10px; } }
+@media (max-width: 900px) { .three { flex-direction: column; gap: 16px; } .how.three > li { width: 100%; } .three .cover { flex-basis: 22%; } }
+@media (max-width: 720px) {
+  header { padding-bottom: 236px; }
+  header h1 { padding-top: 26px; max-width: 7em; }
+  header .lamp { right: -30px; top: -26px; width: 180px; height: 293px; }
+  .hills { height: 150px; }
+  .schools { gap: 24px; }
+  main section { margin-top: -186px; margin-bottom: 40px; }
+  .how { flex-direction: column; gap: 16px; }
+  .how > li { width: 100%; }
+  .how .card { gap: 12px; }
+  .how .cover { flex-basis: 28%; }
+  .how .label strong { font-size: 19px; }
+  .how .label span { font-size: 14px; line-height: 1.35; }
+  .how .open { padding: 0 14px 0 16px; }
+  .schools > li { width: 100%; }
+  .card { padding: 10px; }
+  .later { display: block; }
+  .later > div { padding: 16px 8px 10px; }
+  .later li { width: 100%; }
+  .door .lamp { margin-top: -90px; }
+}
+@media (prefers-reduced-motion: reduce) { *, *::before { transition: none !important; } }

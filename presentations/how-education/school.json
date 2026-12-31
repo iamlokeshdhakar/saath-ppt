@@ -1,0 +1,13 @@
+{
+  "kind": "how",
+  "order": 1,
+  "name": "Education",
+  "place": "For schools",
+  "added": "2026-12-31",
+  "notes": "https://claude.ai/artifact/AGX94hTYubdC8hf4xFGrGM",
+  "fonts": [
+    "plus-jakarta-sans 500 700 800",
+    "young-serif 400"
+  ],
+  "next": "strategy-education"
+}

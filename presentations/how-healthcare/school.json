@@ -1,0 +1,12 @@
+{
+  "kind": "how",
+  "order": 3,
+  "name": "Healthcare",
+  "place": "For hospitals and clinics",
+  "added": "2026-12-31",
+  "notes": "https://claude.ai/artifact/AGX94hTYubdC8hf4xFGrGM",
+  "fonts": [
+    "plus-jakarta-sans 500 700 800",
+    "bricolage-grotesque 700 800"
+  ]
+}

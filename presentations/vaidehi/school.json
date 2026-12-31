@@ -1,0 +1,13 @@
+{
+  "kind": "clinic",
+  "name": "Vaidehi Hospital",
+  "place": "Khejda Baramad, Bhopal",
+  "added": "2026-12-31",
+  "notes": "https://claude.ai/artifact/Ly5kWu975X4uxf7aDwSFQU",
+  "fonts": [
+    "yatra-one 400",
+    "mukta 500 700 800",
+    "plus-jakarta-sans 500 700 800"
+  ],
+  "order": 2
+}

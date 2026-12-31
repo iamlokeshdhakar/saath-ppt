@@ -1,0 +1,55 @@
+{
+  "name": "saath-presentations",
+  "version": "1.0.0",
+  "private": true,
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "password": "node scripts/password.mjs",
+    "decks": "node scripts/decks.mjs",
+    "dev": "node scripts/dev.mjs",
+    "build": "node scripts/decks.mjs && next build",
+    "start": "next start",
+    "check": "node scripts/decks.mjs && tsc --noEmit",
+    "test": "node scripts/test.mjs"
+  },
+  "dependencies": {
+    "@fontsource/anton": "^6.0.2",
+    "@fontsource/baloo-2": "^6.0.2",
+    "@fontsource/baloo-chettan-2": "^6.0.2",
+    "@fontsource/barlow-condensed": "^6.0.2",
+    "@fontsource/bricolage-grotesque": "^6.0.3",
+    "@fontsource/caveat": "^6.0.2",
+    "@fontsource/courier-prime": "^6.0.1",
+    "@fontsource/figtree": "^6.0.1",
+    "@fontsource/fraunces": "^6.0.3",
+    "@fontsource/fredoka": "^6.0.1",
+    "@fontsource/hind": "^6.0.0",
+    "@fontsource/instrument-serif": "^6.0.1",
+    "@fontsource/kalam": "^6.0.0",
+    "@fontsource/lobster": "^6.0.2",
+    "@fontsource/mukta": "^6.0.0",
+    "@fontsource/outfit": "^6.0.1",
+    "@fontsource/overpass": "^6.0.2",
+    "@fontsource/playpen-sans": "^6.0.0",
+    "@fontsource/plus-jakarta-sans": "^6.0.2",
+    "@fontsource/righteous": "^6.0.0",
+    "@fontsource/rozha-one": "^6.0.0",
+    "@fontsource/shrikhand": "^6.0.0",
+    "@fontsource/yatra-one": "^6.0.0",
+    "@fontsource/young-serif": "^6.0.2",
+    "esbuild": "^0.28.2",
+    "next": "^16.5.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "server-only": "^0.0.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "jsdom": "^31.3.0",
+    "typescript": "^7.1.2"
+  }
+}
